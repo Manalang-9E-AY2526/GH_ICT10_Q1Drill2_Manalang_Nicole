@@ -1,0 +1,2 @@
+# GH_ICT10_Q1Drill2_Manalang_Nicole
+Arithmetic Operations
